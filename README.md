@@ -291,4 +291,5 @@ Follow same pattern as Cart model but with `userId` + `productIds[]`.
 
 MIT — Free for personal and commercial use.
 #   A m a z o n  
+ #   E c o m m e r c e  
  
